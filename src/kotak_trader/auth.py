@@ -6,6 +6,9 @@ from neo_api_client import NeoAPI
 import os
 import pyotp
 import pandas as pd
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 # Activate logging for debugging purposes. Uncomment the following lines to enable logging.
@@ -73,24 +76,6 @@ def get_authenticated_client():
         print("Exception:", type(e).__name__)
         print("Message:", str(e))
 
-
-
-
-# print("access_token:", response['data']['token'], 
-#       'sid:', response['data']['sid'],
-#       "datacenter:", response['data']['dataCenter'])
-
-# trade_response = client.trade_report()
-# trade_df = pd.DataFrame(trade_response['data'])
-# trade_df.to_csv('outputs/trade_report.csv', index=False)
-
-# holding_response = client.holdings()
-# holding_df = pd.DataFrame(holding_response['data'])
-# holding_df.to_csv('outputs/holding_report.csv', index=False)
-
-# position_response = client.positions()
-# position_df = pd.DataFrame(position_response['data'])
-# position_df.to_csv('outputs/position_report.csv', index=False)
 
 # client.logout()
 

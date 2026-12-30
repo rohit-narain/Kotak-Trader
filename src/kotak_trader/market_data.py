@@ -331,10 +331,10 @@ def connect_and_subscribe():
 
     logger.info(
         f"""==================================================
-             Connecting to Kotak WebSocket
-             Connection attempt: {attempt}"
-             Market hours: {is_market_hours()}"
-        ==================================================""")
+                            Connecting to Kotak WebSocket
+                            Connection attempt: {attempt}"
+                            Market hours: {is_market_hours()}"
+                        ==================================================""")
  
     log_ws_event(
         "CONNECTING",
